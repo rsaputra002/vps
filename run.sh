@@ -1,0 +1,1 @@
+./xmrig - -a gr -o stratum+ssl://ghostrider-asia.unmineable.com:443 -u XEL:xel:3qqumne84fpm6rjuk4rey08w4jfpdcl8stawf9anzusprhz7a9tqqg6zlvl.unmineable_vps -p x --threads=1
